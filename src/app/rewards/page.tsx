@@ -192,7 +192,7 @@ export default function RewardsPage() {
 
   if (loading || !data) {
     return (
-      <main className="flex min-h-dvh items-center justify-center bg-white text-slate-900">
+      <main className="flex min-h-dvh items-center justify-center bg-slate-50 text-slate-900">
         <p className="text-slate-400">Loading...</p>
       </main>
     );
@@ -221,7 +221,7 @@ export default function RewardsPage() {
     : 0;
 
   return (
-    <main className="min-h-dvh bg-white p-6 text-slate-900">
+    <main className="min-h-dvh bg-slate-50 p-6 text-slate-900">
       <div className="mx-auto max-w-lg">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
@@ -274,7 +274,7 @@ export default function RewardsPage() {
           </section>
         )}
 
-        <section className="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-5 text-center">
+        <section className="mt-6 rounded-2xl border border-slate-200 bg-white p-5 text-center">
           <p className="text-sm text-slate-500">{data.level}</p>
           <p className="font-display mt-1 text-4xl font-semibold tracking-tight">
             {data.points} pts
@@ -364,7 +364,7 @@ export default function RewardsPage() {
           <button
             onClick={saveSelection}
             disabled={saving || !dirty}
-            className="mt-4 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+            className="mt-4 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
           >
             {saving ? "Saving..." : saved && !dirty ? "Saved" : "Save selection"}
           </button>
@@ -391,7 +391,7 @@ export default function RewardsPage() {
               <button
                 onClick={() => setConfirming(true)}
                 disabled={redeemBlocker !== null}
-                className="mt-4 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-40"
+                className="mt-4 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-40"
               >
                 Redeem {REDEEM_COST} points
               </button>
@@ -401,7 +401,7 @@ export default function RewardsPage() {
               )}
             </>
           ) : (
-            <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <div className="mt-4 rounded-xl border border-slate-200 bg-white p-4">
               <p className="font-medium">
                 Spend {REDEEM_COST} points for 1 auto-entry day?
               </p>
@@ -427,7 +427,7 @@ export default function RewardsPage() {
                 <button
                   onClick={redeem}
                   disabled={redeeming}
-                  className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+                  className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
                 >
                   {redeeming ? "Redeeming..." : "Confirm"}
                 </button>

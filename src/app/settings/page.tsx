@@ -129,7 +129,7 @@ function NavRow({
   return (
     <button
       onClick={onClick}
-      className="flex w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-slate-50"
+      className="flex w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-slate-100"
     >
       {Icon && (
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
@@ -385,7 +385,7 @@ export default function SettingsPage() {
   const parent = PARENTS[view];
 
   const editButton =
-    "mt-4 rounded-full border border-slate-300 px-5 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-40";
+    "mt-4 rounded-full border border-slate-300 px-5 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 disabled:opacity-40";
 
   return (
     <main className="min-h-dvh bg-slate-50 p-4 pb-16 text-slate-900 sm:p-6">
@@ -403,7 +403,7 @@ export default function SettingsPage() {
           ) : (
             <button
               onClick={() => go(parent)}
-              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
             >
               ‹ {TITLES[parent]}
             </button>
@@ -712,7 +712,7 @@ export default function SettingsPage() {
                 id="currency"
                 value={currency}
                 onChange={(e) => setCurrency(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
               >
                 {Object.entries(CURRENCIES).map(([code, info]) => (
                   <option key={code} value={code}>
@@ -741,7 +741,7 @@ export default function SettingsPage() {
                 id="calendarPreference"
                 value={calendarPreference}
                 onChange={(e) => setCalendarPreference(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
               >
                 <option value="nepali">Nepali (Bikram Sambat)</option>
                 <option value="english">English (Gregorian)</option>
@@ -760,7 +760,7 @@ export default function SettingsPage() {
               <button
                 onClick={savePreferences}
                 disabled={prefSaving}
-                className="rounded-full bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+                className="rounded-full bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
               >
                 {prefSaving ? "Saving..." : "Save"}
               </button>
@@ -789,7 +789,7 @@ export default function SettingsPage() {
                   placeholder="What's on your mind?"
                   rows={5}
                   maxLength={2000}
-                  className="w-full rounded-xl border border-slate-300 bg-white p-3 text-base outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                  className="w-full rounded-xl border border-slate-300 bg-white p-3 text-base outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                 />
 
                 {feedbackError && (
@@ -799,7 +799,7 @@ export default function SettingsPage() {
                 <button
                   type="submit"
                   disabled={sendingFeedback}
-                  className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+                  className="rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
                 >
                   {sendingFeedback ? "Sending..." : "Send feedback"}
                 </button>

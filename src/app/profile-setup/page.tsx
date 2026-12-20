@@ -32,14 +32,14 @@ export default function ProfileSetupPage() {
 
   if (checking) {
     return (
-      <main className="flex min-h-dvh items-center justify-center bg-white text-slate-900">
+      <main className="flex min-h-dvh items-center justify-center bg-slate-50 text-slate-900">
         <p className="text-slate-400">Loading...</p>
       </main>
     );
   }
 
   return (
-    <main className="flex min-h-dvh items-center justify-center bg-white p-6 text-slate-900">
+    <main className="flex min-h-dvh items-center justify-center bg-slate-50 p-6 text-slate-900">
       <div className="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_rgba(0,0,0,0.06)]">
         <div className="flex flex-wrap items-start justify-between gap-3">
           {/* While profile setup is still mandatory, the brand is not a link. */}

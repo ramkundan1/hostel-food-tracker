@@ -159,7 +159,7 @@ export default function WelcomeContent() {
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/login"
-              className="w-full rounded-full bg-blue-600 px-7 py-3 font-semibold text-white transition-colors hover:bg-blue-700 sm:w-auto"
+              className="w-full rounded-full bg-blue-600 px-7 py-3 font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] sm:w-auto"
             >
               Get started
             </Link>
@@ -259,7 +259,7 @@ export default function WelcomeContent() {
           </p>
           <Link
             href="/login"
-            className="mt-8 inline-block rounded-full bg-blue-600 px-8 py-3 font-semibold text-white transition-colors hover:bg-blue-700"
+            className="mt-8 inline-block rounded-full bg-blue-600 px-8 py-3 font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98]"
           >
             Create your account
           </Link>

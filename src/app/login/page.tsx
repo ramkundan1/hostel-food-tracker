@@ -169,8 +169,8 @@ export default function LoginPage() {
   }
 
   return (
-    <main className="flex min-h-dvh items-center justify-center bg-white p-6 text-slate-900">
-      <div className="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_rgba(0,0,0,0.06)]">
+    <main className="flex min-h-dvh items-center justify-center bg-slate-50 p-6 text-slate-900">
+      <div className="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-8 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_6px_16px_-4px_rgba(37,99,235,0.08)]">
         <Brand />
 
         <h1 className="font-display mt-2 text-3xl font-semibold tracking-tight">
@@ -205,7 +205,7 @@ export default function LoginPage() {
               onChange={(event) => setEmail(event.target.value)}
               placeholder="Email"
               required
-              className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+              className="w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
             />
 
             {mode !== "forgot" && (
@@ -259,7 +259,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+              className="w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
             >
               {loading
                 ? "Please wait..."

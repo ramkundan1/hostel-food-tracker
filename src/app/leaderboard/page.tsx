@@ -97,14 +97,14 @@ export default function LeaderboardPage() {
 
   if (loading || !stats) {
     return (
-      <main className="flex min-h-dvh items-center justify-center bg-white text-slate-900">
+      <main className="flex min-h-dvh items-center justify-center bg-slate-50 text-slate-900">
         <p className="text-slate-400">Loading...</p>
       </main>
     );
   }
 
   return (
-    <main className="min-h-dvh bg-white p-4 text-slate-900 sm:p-6">
+    <main className="min-h-dvh bg-slate-50 p-4 text-slate-900 sm:p-6">
       <div className="mx-auto max-w-2xl">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
@@ -118,7 +118,7 @@ export default function LeaderboardPage() {
         </div>
 
         {/* Your stats */}
-        <section className="mt-6 rounded-3xl border border-slate-200 bg-slate-50 p-6 text-center">
+        <section className="mt-6 rounded-3xl border border-slate-200 bg-white p-6 text-center">
           <p className="text-sm text-slate-500">{stats.level}</p>
           <p className="font-display mt-1 text-5xl font-semibold tracking-tight">
             {stats.points} <span className="text-2xl text-slate-400">pts</span>
@@ -214,7 +214,7 @@ export default function LeaderboardPage() {
 
         <button
           onClick={copyRecap}
-          className="mt-6 w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white transition-colors hover:bg-blue-700"
+          className="mt-6 w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98]"
         >
           {copied ? "Copied — paste it anywhere" : "Copy Shareable Recap"}
         </button>

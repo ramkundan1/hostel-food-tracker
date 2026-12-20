@@ -694,7 +694,7 @@ const router = useRouter();
 
   if (loading) {
     return (
-      <main className="flex min-h-dvh items-center justify-center bg-white text-slate-900">
+      <main className="flex min-h-dvh items-center justify-center bg-slate-50 text-slate-900">
         <p className="text-slate-400">Loading...</p>
       </main>
     );
@@ -702,7 +702,7 @@ const router = useRouter();
 
   if (showPriceSetup) {
     return (
-      <main className="min-h-dvh bg-white p-6 text-slate-900">
+      <main className="min-h-dvh bg-slate-50 p-6 text-slate-900">
         <div className="mx-auto max-w-2xl pt-10">
           <div className="flex items-center justify-between">
             <Brand linked={prices.meal !== null} onClick={() => setShowPriceSetup(false)} />
@@ -718,14 +718,14 @@ const router = useRouter();
                     chicken: null,
                   });
                 }}
-                className="rounded-xl border border-slate-300 bg-slate-50 px-4 py-2 text-sm font-medium hover:bg-slate-100"
+                className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-100"
               >
                 Back
               </button>
             ) : (
               <button
                 onClick={() => setShowPriceSetup(false)}
-                className="rounded-xl border border-slate-300 bg-slate-50 px-4 py-2 text-sm font-medium hover:bg-slate-100"
+                className="rounded-xl border border-slate-300 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-100"
               >
                 Skip for now
               </button>
@@ -758,7 +758,7 @@ const router = useRouter();
             ).map(([key, label]) => (
               <div
                 key={key}
-                className="rounded-2xl border border-slate-200 bg-slate-50 p-5"
+                className="rounded-2xl border border-slate-200 bg-white p-5"
               >
                 <p className="font-semibold">{label}</p>
 
@@ -769,7 +769,7 @@ const router = useRouter();
                     updatePrice(key, e.target.value)
                   }
                   placeholder="Enter price"
-                  className="mt-3 w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                  className="mt-3 w-full rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                 />
               </div>
             ))}
@@ -778,7 +778,7 @@ const router = useRouter();
           <button
             onClick={savePrices}
             disabled={savingPrices}
-            className="mt-6 rounded-full bg-blue-600 px-6 py-3 font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+            className="mt-6 rounded-full bg-blue-600 px-6 py-3 font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50"
           >
             {savingPrices ? "Saving..." : "Save Prices"}
           </button>
@@ -808,7 +808,7 @@ const router = useRouter();
   }
 
   return (
-    <main className="min-h-dvh bg-white p-4 text-slate-900 sm:p-6">
+    <main className="min-h-dvh bg-slate-50 p-4 text-slate-900 sm:p-6">
       <div className="mx-auto max-w-5xl">
         <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
@@ -824,7 +824,7 @@ const router = useRouter();
           <div className="grid grid-cols-4 gap-1.5 sm:flex sm:gap-2">
             <button
               onClick={() => setShowMonthlyReport(true)}
-              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-50 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
+              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-100 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -842,7 +842,7 @@ const router = useRouter();
 
             <button
               onClick={() => router.push("/expenses")}
-              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-50 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
+              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-100 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
             >
               <Wallet className="h-5 w-5 sm:h-4 sm:w-4" />
               Expenses
@@ -850,7 +850,7 @@ const router = useRouter();
 
             <button
               onClick={() => router.push("/leaderboard")}
-              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-50 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
+              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-100 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
             >
               <Trophy className="h-5 w-5 sm:h-4 sm:w-4" />
               Leaderboard
@@ -858,7 +858,7 @@ const router = useRouter();
 
             <button
               onClick={() => router.push("/settings")}
-              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-50 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
+              className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-slate-300 bg-white px-1 py-3 text-[11px] font-medium shadow-sm transition-colors hover:bg-slate-100 sm:flex-row sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
             >
               <Settings className="h-5 w-5 sm:h-4 sm:w-4" />
               Settings
@@ -878,7 +878,7 @@ const router = useRouter();
           </button>
         )}
 
-        <section className="mt-5 rounded-3xl border border-slate-200 bg-slate-50 p-5">
+        <section className="mt-5 rounded-3xl border border-slate-200 bg-white p-5">
           <div className="sm:grid sm:grid-cols-2 sm:items-center sm:gap-6">
             <div>
               <p className="text-sm font-medium text-slate-500">
@@ -936,7 +936,7 @@ const router = useRouter();
                       setNepaliMonthIndex(bs.month);
                       setNepaliDay(bs.day);
                     }}
-                    className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                   />
                   {!selectedDateInfo.invalidReason && (
                     <p className="mt-2 text-xs text-slate-500">
@@ -950,7 +950,7 @@ const router = useRouter();
                     <select
                       value={nepaliYear}
                       onChange={(e) => setNepaliYear(Number(e.target.value))}
-                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                     >
                       {Array.from({ length: 11 }, (_, i) => todayNepali.getYear() - 10 + i).map(
                         (year) => (
@@ -964,7 +964,7 @@ const router = useRouter();
                     <select
                       value={nepaliMonthIndex}
                       onChange={(e) => setNepaliMonthIndex(Number(e.target.value))}
-                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                     >
                       {NEPALI_MONTHS.map((name, index) => (
                         <option key={name} value={index}>
@@ -976,7 +976,7 @@ const router = useRouter();
                     <select
                       value={nepaliDay}
                       onChange={(e) => setNepaliDay(Number(e.target.value))}
-                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                      className="w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
                     >
                       {Array.from({ length: 32 }, (_, i) => i + 1).map((day) => (
                         <option key={day} value={day}>
@@ -1150,7 +1150,7 @@ function MealCard({
 
   return (
     <section
-      className={`rounded-3xl border border-slate-200 border-l-4 ${accentBorder} bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_8px_24px_rgba(0,0,0,0.06)]`}
+      className={`rounded-3xl border border-slate-200 border-l-4 ${accentBorder} bg-white p-5 shadow-[0_1px_3px_rgba(15,23,42,0.04),0_6px_16px_-4px_rgba(37,99,235,0.08)]`}
     >
       <div className="flex items-center justify-between">
         <div>
@@ -1368,7 +1368,7 @@ function MealCard({
       <button
         onClick={onSave}
         disabled={saving}
-        className="sticky bottom-3 z-10 mt-5 w-full rounded-full bg-blue-600 px-5 py-4 text-lg font-semibold text-white shadow-[0_8px_24px_rgba(37,99,235,0.35)] transition-colors hover:bg-blue-700 disabled:opacity-50 md:static"
+        className="sticky bottom-3 z-10 mt-5 w-full rounded-full bg-blue-600 px-5 py-4 text-lg font-semibold text-white shadow-[0_8px_24px_rgba(37,99,235,0.35)] transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50 md:static"
       >
         {saving
           ? "Saving..."
@@ -1469,7 +1469,7 @@ function MonthlyReport({
   }
 
   return (
-    <main className="min-h-dvh bg-white p-4 text-slate-900 sm:p-6">
+    <main className="min-h-dvh bg-slate-50 p-4 text-slate-900 sm:p-6">
       <div className="mx-auto max-w-5xl">
         <div className="flex items-center justify-between">
           <div>
@@ -1482,7 +1482,7 @@ function MonthlyReport({
 
           <button
             onClick={onBack}
-            className="no-print rounded-xl border border-slate-300 bg-white px-4 py-2 font-medium text-slate-700 hover:bg-slate-50"
+            className="no-print rounded-xl border border-slate-300 bg-white px-4 py-2 font-medium text-slate-700 hover:bg-slate-100"
           >
             Back
           </button>
@@ -1495,7 +1495,7 @@ function MonthlyReport({
               onClick={() =>
                 onOpenMonth(month.nepaliYear, month.nepaliMonth)
               }
-              className="flex items-center justify-between rounded-2xl border border-slate-200 bg-slate-50 p-4 text-left hover:border-slate-400"
+              className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 text-left hover:border-slate-400"
             >
               <span className="font-semibold">
                 {formatNepaliMonth(month.nepaliYear, month.nepaliMonth)}
@@ -1508,7 +1508,7 @@ function MonthlyReport({
           ))}
         </div>
 
-        <section className="mt-7 rounded-3xl border border-slate-200 bg-slate-50 p-6">
+        <section className="mt-7 rounded-3xl border border-slate-200 bg-white p-6">
           <p className="text-sm text-slate-500">
             {selectedMonth
               ? "Selected month"
@@ -1558,13 +1558,13 @@ function MonthlyReport({
             <div className="flex gap-2">
               <button
                 onClick={exportCsv}
-                className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold hover:bg-slate-100"
+                className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold hover:bg-slate-100"
               >
                 Export CSV
               </button>
               <button
                 onClick={() => window.print()}
-                className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-semibold hover:bg-slate-100"
+                className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold hover:bg-slate-100"
               >
                 Print / Save PDF
               </button>
@@ -1581,7 +1581,7 @@ function MonthlyReport({
               return (
                 <div
                   key={day}
-                  className="rounded-2xl border border-slate-200 bg-slate-50"
+                  className="rounded-2xl border border-slate-200 bg-white"
                 >
                   <button
                     onClick={() =>
@@ -1725,7 +1725,7 @@ function ReportCard({
   icon: ReactNode;
 }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+    <div className="rounded-2xl border border-slate-200 bg-white p-5">
       <div className="flex items-center gap-2 text-slate-500">
         {icon}
         <p className="text-sm">{title}</p>

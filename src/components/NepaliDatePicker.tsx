@@ -73,7 +73,7 @@ export function formatNepaliDate(v: NepaliDateValue): string {
 }
 
 const selectClass =
-  "w-full min-w-0 rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500";
+  "w-full min-w-0 rounded-xl border border-slate-300 bg-white p-3 text-slate-900 outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15";
 
 export default function NepaliDatePicker({
   value,

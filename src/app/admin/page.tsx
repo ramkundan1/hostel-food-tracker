@@ -230,9 +230,9 @@ export default function AdminPage() {
   }
 
   const numberInput =
-    "w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-base outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500";
+    "w-full min-w-0 rounded-xl border border-slate-300 bg-white p-2.5 text-base outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15";
   const smallButton =
-    "shrink-0 rounded-full bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-50";
+    "shrink-0 rounded-full bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white transition-all hover:bg-blue-700 active:scale-[0.98] disabled:opacity-50";
 
   return (
     <main className="min-h-dvh bg-slate-50 p-4 pb-16 text-slate-900 sm:p-6">
@@ -273,7 +273,7 @@ export default function AdminPage() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search by name or email"
-              className="mt-5 w-full rounded-xl border border-slate-300 bg-white p-3 text-base outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+              className="mt-5 w-full rounded-xl border border-slate-300 bg-white p-3 text-base outline-none focus:border-blue-500 focus:ring-[3px] focus:ring-blue-600/15"
             />
 
             <div className="mt-4 space-y-2">
@@ -287,7 +287,7 @@ export default function AdminPage() {
                 <button
                   key={user.id}
                   onClick={() => openUser(user.id)}
-                  className="flex w-full items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-left transition-colors hover:bg-slate-50"
+                  className="flex w-full items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-left transition-colors hover:bg-slate-100"
                 >
                   <div className="min-w-0">
                     <p className="truncate font-medium">
@@ -321,7 +321,7 @@ export default function AdminPage() {
                 setDetail(null);
                 setMessage("");
               }}
-              className="mt-6 rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+              className="mt-6 rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100"
             >
               ‹ All users
             </button>
@@ -465,7 +465,7 @@ export default function AdminPage() {
                       <button
                         disabled={busy}
                         onClick={() => runAndRefresh("verifyEmail", undefined, "Email marked as verified.")}
-                        className="w-full rounded-full border border-slate-300 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
+                        className="w-full rounded-full border border-slate-300 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 disabled:opacity-50"
                       >
                         Mark email as verified
                       </button>
